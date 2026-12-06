@@ -42,7 +42,7 @@ vcal build [--config config.yml] [--data data] [--output dist]
 
 构建时，会将本次构建的产物，与 `dist` 中上次的产物比对。  
 若内容一致，则不更新 DTSTAMP。  
-若内容不同，或者首次竖线，则将当前时间作为 DTSTAMP，客户端覆盖更新/添加此条目数据。
+若内容不同，或者首次出现，则将当前时间作为 DTSTAMP，客户端覆盖更新/添加此条目数据。
 
 ### ics update
 
