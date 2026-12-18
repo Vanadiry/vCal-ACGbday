@@ -20,16 +20,15 @@ vCal-ACGbday 还提供了防止剧透的 / 使用角色原名的订阅，请参�
 
 如需在你的网页嵌入，请参考[在网页上嵌入](https://vanadiry.com/wiki/vcal/acgbday/subscribe/#%E5%9C%A8%E7%BD%91%E9%A1%B5%E4%B8%8A%E5%B5%8C%E5%85%A5)小节。
 
-## 贡献
+## 贡献和许可
 
 若发现错误/有歧义/请求新增角色，请在[项目 Issues](https://github.com/Vanadiry/vCal-ACGbday/issues) 提交。  
 其他留言，请前往[项目留言板](https://vanadiry.com/wiki/vcal/acgbday/issue/)。
 
 要为项目提交数据，请参考[贡献指南](CONTRIBUTING.md)。
-
-## 许可
-
-本项目采用 MIT 许可协议。
+本仓库内容使用 MIT 协议开源，为 vCal-ACGbday 提交的贡献内容默认以相同协议发布。  
 
 部分数据来源于[萌娘百科](https://mzh.moegirl.org.cn)，稍加修改以适应本项目。  
 感谢 [Bangumi 番组计划](https://bgm.tv/)的 Wiki API。
+
+Copyright (c) 2023 Vanadiry

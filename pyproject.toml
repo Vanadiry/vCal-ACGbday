@@ -6,6 +6,8 @@ requires-python = ">=3.11"
 authors = [
     {name = "Vanadiry", email = "v@vanadiry.com"},
 ]
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = [
     "icalendar>=7.3.0",
     "jsonschema>=4.26.0",
